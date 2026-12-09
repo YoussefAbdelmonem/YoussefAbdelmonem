@@ -1,10 +1,10 @@
 <!-- ============================== HEADER ============================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:02569B,100:00ADD8&height=200&section=header&text=Youssef%20Ramadan&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Mobile%20Software%20Engineer%20%E2%80%A2%20Flutter%20%2F%20React%20Native%20%E2%80%A2%20Germany%20%F0%9F%87%A9%F0%9F%87%AA&descSize=17&descAlignY=58&animation=twinkling" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:02569B,100:00ADD8&height=200&section=header&text=Youssef%20Ramadan&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Mobile%20%26%20Backend%20Integration%20%E2%80%A2%20Germany%20%F0%9F%87%A9%F0%9F%87%AA&descSize=17&descAlignY=58&animation=twinkling" width="100%" alt="Header" />
 
 <a href="https://github.com/YoussefAbdelmonem">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&repeat=true&width=640&lines=Hi+there!+I%27m+Youssef+%F0%9F%91%8B;Production-grade+Flutter+apps+for+iOS+%26+Android;20%2B+apps+shipped+%E2%80%A2+15%2B+on+App+Store+%26+Google+Play;Flutter+%E2%80%A2+React+Native+%E2%80%A2+TypeScript;Based+in+M%C3%BClheim%2C+Germany+%F0%9F%87%A9%F0%9F%87%AA;Clean+Architecture+%E2%80%A2+BLoC%2FCubit+%E2%80%A2+Riverpod;Fintech+%E2%80%A2+Marketplaces+%E2%80%A2+Delivery+%E2%80%A2+Booking" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&repeat=true&width=640&lines=Hi+there!+I%27m+Youssef+%F0%9F%91%8B;Production-grade+Flutter+apps+for+iOS+%26+Android;20%2B+apps+shipped+%E2%80%A2+15%2B+on+App+Store+%26+Google+Play;Led+a+team+of+three+on+a+3-app+delivery+platform;Flutter+%E2%80%A2+Kotlin+%E2%80%A2+Swift+%E2%80%A2+TypeScript;Learning+Java+Spring+Boot+%26+Node.js;Based+in+M%C3%BClheim%2C+Germany+%F0%9F%87%A9%F0%9F%87%AA;Clean+Architecture+%E2%80%A2+BLoC%2FCubit+%E2%80%A2+Riverpod;Fintech+%E2%80%A2+Marketplaces+%E2%80%A2+Delivery+%E2%80%A2+Booking" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -24,7 +24,7 @@
 <!-- ============================== AT A GLANCE ============================== -->
 <div align="center">
 
-| <h2>4+</h2>Years in Mobile | <h2>20+</h2>Apps Shipped | <h2>15+</h2>On App Store & Google Play | <h2>+15%</h2>User Retention |
+| <h2>4+</h2>Years Professional | <h2>20+</h2>Apps Shipped | <h2>15+</h2>On App Store & Google Play | <h2>+15%</h2>User Retention |
 |:---:|:---:|:---:|:---:|
 
 </div>
@@ -33,26 +33,28 @@
 
 ## <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" alt="wave"> About Me
 
-I'm a **Mobile Software Engineer** building secure, production-grade apps for **iOS and Android** with **Flutter**, plus working knowledge of **React Native** and **TypeScript**. I own revenue-critical flows end to end, from technical design to production: **ordering, basket and checkout, payments and real-time delivery tracking**.
+I'm a **Software Engineer** focused on **mobile and backend integration**, with **4+ years** of professional experience building and running production apps for real customers on **iOS and Android**. I'm strongest in **Dart/Flutter**, with working knowledge of **Kotlin, Swift, React Native and TypeScript**, and I'm currently building backend skills in **Java (Spring Boot)** and **Node.js**.
+
+Most recently I **led a team of three** on a three-sided delivery platform (customer, vendor, driver), owning the **order lifecycle and payment flows** from technical design to release, and running the team's **code review, release pipeline and documentation**.
 
 I've worked in **regulated environments** (fintech with a focus on security, data protection and compliance), built **multi-sided real-time platforms**, and shipped **20+ apps** — **15+ of them live on the App Store & Google Play**, plus Huawei AppGallery. I build modular, testable apps with **Clean Architecture** and **BLoC/Riverpod**, write automated tests, review code through pull requests, and ship through **CI/CD pipelines**.
 
-I operate what I build: I monitor **crash-free sessions, performance and retention** with Crashlytics, Sentry and analytics, and use that data to decide what to improve next. I use **AI agents daily** (Claude Code, GitHub Copilot, Codex) within firm boundaries — every generated change is reviewed, tested and validated before release.
+I operate what I build: I monitor **crash-free sessions, performance and retention** with Crashlytics, Sentry and analytics, and use that data to decide what to improve next. I work closely with **product managers, designers and QA**. I use **AI agents daily** (Claude Code, GitHub Copilot, Codex) within firm boundaries — every generated change is reviewed, tested and validated before release.
 
 I hold a **B.Sc. in Bioinformatics**, which gives me a solid foundation for data-heavy and **digital-health** products. Based in **Mülheim, Germany 🇩🇪** with a **German residence permit** — open to relocation across Europe, including **Warsaw, Poland 🇵🇱**.
 
 ```dart
 class Youssef extends SoftwareEngineer {
-  final role         = 'Mobile Software Engineer';
+  final role         = 'Software Engineer · Mobile & Backend Integration';
   final basedIn      = 'Mülheim, Germany 🇩🇪';
   final mobile       = ['Flutter', 'Dart', 'React Native', 'TypeScript', 'Kotlin', 'Swift'];
   final architecture = ['Clean Architecture', 'SOLID', 'MVC', 'MVVM', 'Feature-first modules'];
   final state        = ['BLoC', 'Cubit', 'Riverpod', 'Provider'];
   final testing      = ['Unit', 'Widget', 'Golden', 'Static analysis'];
-  final realtime     = ['Socket.IO', 'Pusher', 'SignalR', 'Agora'];
+  final realtime     = ['Socket.IO', 'Pusher', 'SignalR', 'Agora', 'ZegoCloud'];
   final shipping     = ['CodeMagic', 'Fastlane', 'GitHub Actions'];
   final monitoring   = ['Crashlytics', 'Sentry'];
-  final aiTools      = ['Claude Code', 'Figma MCP', 'GitHub Copilot', 'Codex', 'Cursor'];
+  final aiTools      = ['Claude Code', 'CLAUDE.md', 'Figma MCP', 'GitHub Copilot', 'Codex', 'Cursor'];
   final learning     = ['Node.js', 'Java Spring Boot'];
   final languages    = {'Arabic': 'Native', 'English': 'Advanced', 'German': 'B2'};
 
@@ -69,14 +71,14 @@ class Youssef extends SoftwareEngineer {
 <tr>
 <td width="72%" valign="top">
 
-### Mobile Developer · [Al Almiya Alhura](https://www.linkedin.com/company/trueventures11/)
-- Owned **revenue-critical flows end to end** — menu and product discovery, basket, checkout, payments and delivery tracking — across a **three-app delivery ecosystem** (customer, vendor, driver)
-- Integrated **payments (card checkout, Apple Pay)**, Firebase, FCM push notifications and analytics
+### Software Engineer · [Al Almiya Alhura](https://www.linkedin.com/company/trueventures11/)
+- Led a **team of three** building a **three-app delivery platform** (customer, vendor, driver); owned technical design, code review and releases to the App Store and Google Play
+- Integrated **card and Apple Pay payments**, Firebase, FCM push notifications and analytics
 - Fixed **race conditions in the payment state flow** to make checkout reliable, contributing to a **15% increase in user retention**
-- Built a **shared design system & reusable UI component library** used across multiple apps
-- Structured **multi-role, real-time** features with Clean Architecture + BLoC/Cubit to stay maintainable and testable
-- Used **Claude Code and Figma MCP** to speed up design-to-code, with all generated code validated through review, static analysis and tests
-- Wrote and maintained **technical documentation** (READMEs, architecture overviews, API notes, onboarding guides)
+- Monitored production health with **Crashlytics and Sentry** (crash-free sessions, performance profiling) and fixed memory and rendering issues
+- Ran the team's **engineering process**: pull request reviews, static analysis and automated tests, and CI/CD with **GitHub Actions, Fastlane and CodeMagic**
+- Wrote and maintained **technical documentation** (READMEs, architecture overviews, API integration notes) so new developers could contribute quickly
+- Used **Claude Code** with project instructions and **Figma MCP** to speed up design-to-code work; all generated code validated through review, static analysis and tests
 
 </td>
 <td width="28%" valign="top" align="right"><b>09/2024 – 11/2026</b></td>
@@ -85,11 +87,9 @@ class Youssef extends SoftwareEngineer {
 <td width="72%" valign="top">
 
 ### Mobile Developer · [Neop](https://www.linkedin.com/company/neopksa/)
-- Worked in a **Scrum** team with PMs, QA and a Scrum Master — from sprint planning through QA to release
-- Implemented features and integrated REST APIs and third-party services
-- Contributed to the company's **React Native** app alongside the Flutter apps — built and maintained features in **TypeScript**, fixed bugs and integrated REST APIs across iOS and Android
-- Promoted best practices and regular **code reviews**
-- Published and maintained apps on **Google Play, App Store and Huawei AppGallery**
+- Worked in a **Scrum** team with product managers, QA and a Scrum Master, taking features from sprint planning through QA verification to release
+- Implemented app features and integrated **RESTful APIs** and third-party services to improve functionality and user experience
+- Contributed to the company's **React Native** app alongside the Flutter apps: built and maintained features in **TypeScript**, fixed bugs, and integrated REST APIs across iOS and Android
 
 </td>
 <td width="28%" valign="top" align="right"><b>11/2022 – 09/2024</b></td>
@@ -104,18 +104,8 @@ class Youssef extends SoftwareEngineer {
 <tr>
 <td width="50%" valign="top">
 
-### 💳 Rakeez — Fintech Platform
-Secure app for issuing **debt instruments and Sukuk** in a regulated environment — **biometric login** (Face ID / Touch ID / fingerprint), token storage backed by **iOS Keychain and Android Keystore**, automatic session timeout and secure logout.
-
-[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/rakeez-%D8%B1%D9%83%D9%8A%D8%B2/id1666327789)
-[![Google Play](https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=sa.rakeez.app)
-[![AppGallery](https://img.shields.io/badge/AppGallery-CF0A2C?style=flat-square&logo=huawei&logoColor=white)](https://appgallery.huawei.com/#/app/C110159905)
-
-</td>
-<td width="50%" valign="top">
-
 ### 🛵 Tamm Order — Delivery Ecosystem
-A **three-app, multi-sided** delivery platform (customer, vendor, driver) with full order lifecycle, **real-time tracking** and role-based communication.
+A **Lieferando-style**, multi-sided delivery ecosystem of **three integrated apps** (customer, vendor, driver) with end-to-end **order lifecycle management**, **real-time location tracking** and role-based communication between all parties.
 
 [![Client](https://img.shields.io/badge/Client-iOS-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/tamm-order/id6748983606)
 [![Provider](https://img.shields.io/badge/Provider-iOS-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/tamm-order-provider/id6749199838)
@@ -123,6 +113,16 @@ A **three-app, multi-sided** delivery platform (customer, vendor, driver) with f
 <br/>
 [![Provider](https://img.shields.io/badge/Provider-Android-34A853?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.alalmiyaalhura.tammorderprovider)
 [![Driver](https://img.shields.io/badge/Driver-Android-34A853?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.alalmiyaalhura.tammorderdriver)
+
+</td>
+<td width="50%" valign="top">
+
+### 💳 Rakeez — Regulated Fintech Platform
+Secure app for issuing **debt instruments and Sukuk** in a regulated environment — **biometric login** (Face ID / Touch ID / fingerprint), token storage backed by **iOS Keychain and Android Keystore**, automatic session timeout and secure logout.
+
+[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/rakeez-%D8%B1%D9%83%D9%8A%D8%B2/id1666327789)
+[![Google Play](https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=sa.rakeez.app)
+[![AppGallery](https://img.shields.io/badge/AppGallery-CF0A2C?style=flat-square&logo=huawei&logoColor=white)](https://appgallery.huawei.com/#/app/C110159905)
 
 </td>
 </tr>
@@ -210,6 +210,7 @@ Brand growth and engagement platform — manage channels, **schedule posts** and
 ![Pusher](https://img.shields.io/badge/Pusher-300D4F?style=flat-square&logo=pusher&logoColor=white)
 ![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Agora](https://img.shields.io/badge/Agora_Video-099DFD?style=flat-square&logo=agora&logoColor=white)
+![ZegoCloud](https://img.shields.io/badge/ZegoCloud-0055FF?style=flat-square)
 ![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white)
 ![Payments](https://img.shields.io/badge/Card_%26_Apple_Pay-000000?style=flat-square&logo=applepay&logoColor=white)
 ![FCM](https://img.shields.io/badge/FCM_Push-DD2C00?style=flat-square&logo=firebase&logoColor=white)
@@ -222,9 +223,10 @@ Brand growth and engagement platform — manage channels, **schedule posts** and
 ![Crashlytics](https://img.shields.io/badge/Crashlytics-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 ![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white)
 ![Performance](https://img.shields.io/badge/Performance_Profiling-30363D?style=flat-square)
+![Memory & Rendering](https://img.shields.io/badge/Memory_%26_Rendering_Optimisation-30363D?style=flat-square)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 ![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat-square&logo=trello&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code_%2B_MCP-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code_%2B_CLAUDE.md_%2B_MCP-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-24292F?style=flat-square&logo=githubcopilot&logoColor=white)
 ![Codex](https://img.shields.io/badge/Codex-30363D?style=flat-square)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
@@ -282,7 +284,7 @@ Faculty of Computers & Information Sciences<br/>
 
 <div align="center">
 
-Open to **mobile engineering roles (Flutter / React Native)** in **Germany**, **Poland** or **across Europe** — on-site, hybrid or remote.
+Open to **software engineering roles in mobile & backend integration (Flutter / React Native)** in **Germany**, **Poland** or **across Europe** — on-site, hybrid or remote.
 
 [![Portfolio](https://img.shields.io/badge/See_My_Work-6C4CE0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://youssefabdelmonem.github.io/)
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssefabdelmonem/)
