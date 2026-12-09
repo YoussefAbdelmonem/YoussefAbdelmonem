@@ -1,7 +1,7 @@
 <!-- ============================== HEADER ============================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:02569B,100:00ADD8&height=200&section=header&text=Youssef%20Ramadan&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Mobile%20%26%20Backend%20Integration%20%E2%80%A2%20Germany%20%F0%9F%87%A9%F0%9F%87%AA&descSize=17&descAlignY=58&animation=twinkling" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:02569B,100:00ADD8&height=200&section=header&text=Youssef%20Ramadan&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Mobile%20%2B%20Backend%20Integration%20%E2%80%A2%20Germany%20%F0%9F%87%A9%F0%9F%87%AA&descSize=17&descAlignY=58&animation=twinkling" width="100%" alt="Header" />
 
 <a href="https://github.com/YoussefAbdelmonem">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&repeat=true&width=640&lines=Hi+there!+I%27m+Youssef+%F0%9F%91%8B;Production-grade+Flutter+apps+for+iOS+%26+Android;20%2B+apps+shipped+%E2%80%A2+15%2B+on+App+Store+%26+Google+Play;Led+a+team+of+three+on+a+3-app+delivery+platform;Flutter+%E2%80%A2+Kotlin+%E2%80%A2+Swift+%E2%80%A2+TypeScript;Learning+Java+Spring+Boot+%26+Node.js;Based+in+M%C3%BClheim%2C+Germany+%F0%9F%87%A9%F0%9F%87%AA;Clean+Architecture+%E2%80%A2+BLoC%2FCubit+%E2%80%A2+Riverpod;Fintech+%E2%80%A2+Marketplaces+%E2%80%A2+Delivery+%E2%80%A2+Booking" alt="Typing SVG" />
